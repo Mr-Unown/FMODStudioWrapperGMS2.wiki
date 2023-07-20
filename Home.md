@@ -11,4 +11,3 @@ FMOD Studio Bindings for GMS2, focused on opening bank files. Can be used in Win
 * the "Desktop development with C++" workload from the Visual Studio Installer.
 
 
-Special thanks to [@lerp32 ](https://github.com/lerp32) for starting this wiki.
