@@ -134,6 +134,6 @@ Plays an event. Only for one-and-done events.
 
 | Arguments | Argument Type |
 | - | - |
-| event_path | Double |
+| event_path | String |
 
 Check if any instance of the event is playing.
