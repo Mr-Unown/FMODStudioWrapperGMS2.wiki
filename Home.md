@@ -4,7 +4,7 @@ This wiki is a W.I.P.
 FMOD Studio Bindings for GMS2, focused on opening bank files. Can be used in Windows games.
 
 # Usage
-
+FMOD manager object must be persistent.
 # Compiling
 ### Windows Dependencies
 * Windows 10 or above.
