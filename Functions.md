@@ -14,6 +14,13 @@ Creates the FMOD System. Required to be executed at least once for the extension
 | numberofchannels | Double |
 
 Initializes channels. Required to be executed at least once for the extension to work.
+### fmod_update
+
+| Arguments | Argument Type |
+| - | - |
+| None |  |
+
+Updates the FMOD System. Required to be executed every frame for the the extension to work.
 
 ### fmod_loadBank
 
@@ -30,14 +37,6 @@ Loads the specified `*.bank` file.
 | bank_handle | Double |
 
 Loads Sample data from the specified `*.bank` file.
-
-### fmod_update
-
-| Arguments | Argument Type |
-| - | - |
-| None |  |
-
-Updates the FMOD System. Required to be executed every frame for the the extension to work.
 
 # Event Functions
 
