@@ -12,8 +12,10 @@ Creates the FMOD System. Required to be executed at least once for the extension
 | Arguments | Argument Type |
 | - | - |
 | numberofchannels | Double |
+| studioInitFlags | Double |
 
-Initializes channels. Required to be executed at least once for the extension to work.
+Initializes the FMOD system. Required to be executed at least once for the extension to work.
+
 ### fmod_update
 
 | Arguments | Argument Type |
